@@ -9,7 +9,7 @@
 
 # Notes Section
 This section will be used to document the exercises listed above
-
 ***
+
 
 
